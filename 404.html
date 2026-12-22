@@ -24,13 +24,19 @@
   <h1>دعوة إلى مصحفنا</h1>
   <p id="msg">حمّل التطبيق، ثم أدخل رمز الدعوة من «المجموعات».</p>
   <div class="code" id="code"></div>
-  <a class="store" href="https://apps.apple.com/app/id6836324066">تنزيل من App Store</a>
+  <a class="store" id="store" href="https://apps.apple.com/app/id6836324066">تنزيل من App Store</a>
   <div class="studio">Munni Studio</div>
 </main>
 <script>
-  // Only /join/<code> is an invite; anything else goes to the app on the App Store.
+  // Android phones get Google Play; everyone else the App Store.
+  var store = /Android/i.test(navigator.userAgent)
+    ? { url: 'https://play.google.com/store/apps/details?id=com.quraanchallenge.app', label: 'تنزيل من Google Play' }
+    : { url: 'https://apps.apple.com/app/id6836324066', label: 'تنزيل من App Store' };
+  var a = document.getElementById('store');
+  a.href = store.url; a.textContent = store.label;
+  // Only /join/<code> is an invite; anything else goes to the app's store page.
   var m = location.pathname.match(/^\/join\/([A-Za-z0-9]{4,12})\/?$/);
-  if (!m) { location.replace('https://apps.apple.com/app/id6836324066'); }
+  if (!m) { location.replace(store.url); }
   else { document.getElementById('code').textContent = m[1].toUpperCase(); }
 </script>
 </body>
