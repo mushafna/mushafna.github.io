@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.quraanchallenge.app",
+      "sha256_cert_fingerprints": [
+        "C3:53:C0:C6:4B:9F:50:FB:E6:99:79:4D:76:5C:47:3A:79:8C:63:C8:53:72:53:71:34:51:09:F7:AA:78:CA:C3",
+        "76:B8:B5:E0:6B:5F:FD:89:66:F9:A4:AE:A1:DE:81:4E:F7:BA:DF:2E:E7:86:28:2A:5F:A1:55:57:AE:7F:B0:0E",
+        "37:D1:5F:F0:86:66:0C:0F:9D:D5:D5:52:F9:18:F0:99:59:EF:89:13:44:56:A2:83:78:5C:2D:0D:47:03:01:61"
+      ]
+    }
+  }
+]
